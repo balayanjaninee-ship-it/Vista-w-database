@@ -1,0 +1,10 @@
+{
+  "description": "Manage fleet availability, reservations, maintenance, and trip monitoring in one hub, helping administrators and personnel coordinate vehicle use.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
